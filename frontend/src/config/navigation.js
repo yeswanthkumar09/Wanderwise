@@ -1,0 +1,122 @@
+import {
+  Activity,
+  BadgeCheck,
+  BarChart3,
+  Bell,
+  Bookmark,
+  Bot,
+  Briefcase,
+  Building2,
+  CalendarCheck,
+  Compass,
+  FileText,
+  Flag,
+  Globe,
+  HelpCircle,
+  LayoutDashboard,
+  ListChecks,
+  Luggage,
+  Map,
+  MapPin,
+  MessageSquare,
+  PlusSquare,
+  Route,
+  Settings,
+  ShieldAlert,
+  ShieldCheck,
+  Sparkles,
+  Store,
+  User,
+  Users,
+  Wallet,
+} from 'lucide-react';
+
+export const PUBLIC_NAV_ITEMS = [
+  { label: 'Overview', to: '/' },
+  { label: 'Discover', to: '/discover' },
+  { label: 'Marketplace', to: '/marketplace' },
+  { label: 'About', to: '/about' },
+  { label: 'Contact', to: '/contact' },
+];
+
+export const CUSTOMER_MAIN_NAV = [
+  { id: 'dashboard', label: 'Dashboard', to: '/customer/dashboard', icon: LayoutDashboard },
+  { id: 'discover', label: 'Discover', to: '/customer/discover', icon: Compass },
+  { id: 'marketplace', label: 'Marketplace', to: '/customer/marketplace', icon: Store },
+  { id: 'inquiries', label: 'My Inquiries', to: '/customer/inquiries', icon: MessageSquare },
+  { id: 'booking-requests', label: 'Booking Requests', to: '/customer/booking-requests', icon: CalendarCheck },
+  { id: 'recommendations', label: 'Recommendations', to: '/customer/recommendations', icon: Sparkles },
+  { id: 'my-trips', label: 'My Trips', to: '/customer/trips', icon: Luggage },
+  { id: 'trip-planner', label: 'Trip Planner', to: '/customer/planner', icon: Route },
+  { id: 'group-travel', label: 'Group Travel', to: '/customer/groups', icon: Users },
+  { id: 'budget', label: 'Budget & Expenses', to: '/customer/budget', icon: Wallet },
+  { id: 'copilot', label: 'AI Travel Copilot', to: '/customer/copilot', icon: Bot },
+  { id: 'companion', label: 'Travel Companion', to: '/customer/companion', icon: Map },
+  { id: 'saved', label: 'Saved Places', to: '/customer/saved', icon: Bookmark },
+];
+
+export const CUSTOMER_SECONDARY_NAV = [
+  { id: 'notifications', label: 'Notifications', to: '/customer/notifications', icon: Bell },
+  { id: 'support', label: 'Help & Support', to: '/customer/support', icon: HelpCircle },
+  { id: 'profile', label: 'Profile', to: '/customer/profile', icon: User },
+  { id: 'settings', label: 'Settings', to: '/customer/settings', icon: Settings },
+];
+
+export const SELLER_NAV = [
+  { id: 'seller-dashboard', label: 'Seller Dashboard', to: '/seller/dashboard', icon: LayoutDashboard },
+  { id: 'my-listings', label: 'My Listings', to: '/seller/listings', icon: ListChecks },
+  { id: 'create-listing', label: 'Create Listing', to: '/seller/listings/new', icon: PlusSquare },
+  { id: 'booking-requests', label: 'Booking Requests', to: '/seller/bookings', icon: CalendarCheck },
+  { id: 'customer-inquiries', label: 'Customer Inquiries', to: '/seller/inquiries', icon: MessageSquare },
+  { id: 'listing-analytics', label: 'Listing Analytics', to: '/seller/analytics', icon: BarChart3 },
+  { id: 'seller-notifications', label: 'Notifications', to: '/seller/notifications', icon: Bell },
+  { id: 'business-profile', label: 'Business Profile', to: '/seller/profile', icon: Briefcase },
+  { id: 'seller-settings', label: 'Settings', to: '/seller/settings', icon: Settings },
+];
+
+export const ADMIN_NAV = [
+  { id: 'admin-overview', label: 'Admin Overview', to: '/admin/overview', icon: LayoutDashboard },
+  { id: 'user-management', label: 'User Management', to: '/admin/users', icon: Users },
+  { id: 'seller-management', label: 'Seller Management', to: '/admin/sellers', icon: Building2 },
+  { id: 'seller-verification', label: 'Seller Verification', to: '/admin/verifications', icon: BadgeCheck },
+  { id: 'listing-moderation', label: 'Listing Moderation', to: '/admin/moderation', icon: ShieldCheck },
+  { id: 'destination-management', label: 'Destination Management', to: '/admin/destinations', icon: MapPin },
+  { id: 'content-management', label: 'Content Management', to: '/admin/content', icon: FileText },
+  { id: 'reports-complaints', label: 'Reports & Complaints', to: '/admin/complaints', icon: Flag },
+  { id: 'platform-analytics', label: 'Platform Analytics', to: '/admin/analytics', icon: Activity },
+  { id: 'system-settings', label: 'System Settings', to: '/admin/settings', icon: Settings },
+  { id: 'audit-logs', label: 'Audit Logs', to: '/admin/audit-logs', icon: ShieldAlert },
+];
+
+export const ROLE_WORKSPACE_META = {
+  customer: {
+    role: 'customer',
+    badge: 'Traveler Workspace',
+    subtitle: 'Traveler',
+    homeRoute: '/customer/dashboard',
+    notificationsRoute: '/customer/notifications',
+    profileRoute: '/customer/profile',
+    settingsRoute: '/customer/settings',
+    icon: Globe,
+  },
+  seller: {
+    role: 'seller',
+    badge: 'Provider Portal',
+    subtitle: 'Provider',
+    homeRoute: '/seller/dashboard',
+    notificationsRoute: '/seller/notifications',
+    profileRoute: '/seller/profile',
+    settingsRoute: '/seller/settings',
+    icon: Briefcase,
+  },
+  admin: {
+    role: 'admin',
+    badge: 'Platform Governance',
+    subtitle: 'Admin',
+    homeRoute: '/admin/overview',
+    notificationsRoute: '/admin/complaints',
+    profileRoute: '/admin/settings',
+    settingsRoute: '/admin/settings',
+    icon: ShieldCheck,
+  },
+};

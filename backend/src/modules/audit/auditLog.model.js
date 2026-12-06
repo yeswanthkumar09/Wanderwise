@@ -1,0 +1,166 @@
+import mongoose from 'mongoose';
+import { USER_ROLES } from '../users/user.model.js';
+
+export const AUDIT_ENTITY_TYPES = Object.freeze({
+  DESTINATION: 'DESTINATION',
+  USER: 'USER',
+  SELLER: 'SELLER',
+  MEDIA: 'MEDIA',
+  LISTING: 'LISTING',
+  INQUIRY: 'INQUIRY',
+  BOOKING_REQUEST: 'BOOKING_REQUEST',
+  TRIP: 'TRIP',
+  EXPENSE: 'EXPENSE',
+  SETTLEMENT: 'SETTLEMENT',
+  TRIP_BUDGET: 'TRIP_BUDGET',
+  ACTIVITY: 'ACTIVITY',
+  ATTRACTION: 'ATTRACTION',
+  TRAVEL_GUIDE: 'TRAVEL_GUIDE',
+  DESTINATION_BUDGET: 'DESTINATION_BUDGET',
+  SAMPLE_ITINERARY: 'SAMPLE_ITINERARY',
+});
+
+export const AUDIT_ACTIONS = Object.freeze({
+  DESTINATION_CREATED: 'DESTINATION_CREATED',
+  DESTINATION_UPDATED: 'DESTINATION_UPDATED',
+  DESTINATION_SUBMITTED: 'DESTINATION_SUBMITTED',
+  DESTINATION_PUBLISHED: 'DESTINATION_PUBLISHED',
+  DESTINATION_REJECTED: 'DESTINATION_REJECTED',
+  DESTINATION_ARCHIVED: 'DESTINATION_ARCHIVED',
+  DESTINATION_DELETED: 'DESTINATION_DELETED',
+  SELLER_PROFILE_UPDATED: 'SELLER_PROFILE_UPDATED',
+  VERIFICATION_DOC_UPLOADED: 'VERIFICATION_DOC_UPLOADED',
+  VERIFICATION_DOC_DELETED: 'VERIFICATION_DOC_DELETED',
+  SELLER_APPROVED: 'SELLER_APPROVED',
+  SELLER_REJECTED: 'SELLER_REJECTED',
+  USER_SUSPENDED: 'USER_SUSPENDED',
+  USER_REACTIVATED: 'USER_REACTIVATED',
+  USER_DISABLED: 'USER_DISABLED',
+  MEDIA_UPLOADED: 'MEDIA_UPLOADED',
+  MEDIA_DELETED: 'MEDIA_DELETED',
+  MEDIA_MODERATED: 'MEDIA_MODERATED',
+  LISTING_CREATED: 'LISTING_CREATED',
+  LISTING_UPDATED: 'LISTING_UPDATED',
+  LISTING_SUBMITTED: 'LISTING_SUBMITTED',
+  LISTING_APPROVED: 'LISTING_APPROVED',
+  LISTING_REJECTED: 'LISTING_REJECTED',
+  LISTING_SUSPENDED: 'LISTING_SUSPENDED',
+  LISTING_REINSTATED: 'LISTING_REINSTATED',
+  LISTING_ARCHIVED: 'LISTING_ARCHIVED',
+  LISTING_DELETED: 'LISTING_DELETED',
+  BOOKING_REQUEST_RESPONDED: 'BOOKING_REQUEST_RESPONDED',
+  INQUIRY_RESPONDED: 'INQUIRY_RESPONDED',
+  TRIP_CREATED: 'TRIP_CREATED',
+  TRIP_UPDATED: 'TRIP_UPDATED',
+  TRIP_DUPLICATED: 'TRIP_DUPLICATED',
+  TRIP_ARCHIVED: 'TRIP_ARCHIVED',
+  TRIP_RESTORED: 'TRIP_RESTORED',
+  TRIP_DELETED: 'TRIP_DELETED',
+  EXPENSE_CREATED: 'EXPENSE_CREATED',
+  EXPENSE_UPDATED: 'EXPENSE_UPDATED',
+  EXPENSE_VOIDED: 'EXPENSE_VOIDED',
+  SETTLEMENT_RECORDED: 'SETTLEMENT_RECORDED',
+  SETTLEMENT_VOIDED: 'SETTLEMENT_VOIDED',
+  TRIP_BUDGET_UPDATED: 'TRIP_BUDGET_UPDATED',
+  RECEIPT_UPLOADED: 'RECEIPT_UPLOADED',
+  RECEIPT_DELETED: 'RECEIPT_DELETED',
+  ACTIVITY_CREATED: 'ACTIVITY_CREATED',
+  ACTIVITY_UPDATED: 'ACTIVITY_UPDATED',
+  ATTRACTION_CREATED: 'ATTRACTION_CREATED',
+  ATTRACTION_UPDATED: 'ATTRACTION_UPDATED',
+  ATTRACTION_PUBLISHED: 'ATTRACTION_PUBLISHED',
+  ATTRACTION_REJECTED: 'ATTRACTION_REJECTED',
+  ATTRACTION_ARCHIVED: 'ATTRACTION_ARCHIVED',
+  TRAVEL_GUIDE_CREATED: 'TRAVEL_GUIDE_CREATED',
+  TRAVEL_GUIDE_UPDATED: 'TRAVEL_GUIDE_UPDATED',
+  TRAVEL_GUIDE_PUBLISHED: 'TRAVEL_GUIDE_PUBLISHED',
+  TRAVEL_GUIDE_REJECTED: 'TRAVEL_GUIDE_REJECTED',
+  TRAVEL_GUIDE_ARCHIVED: 'TRAVEL_GUIDE_ARCHIVED',
+  DESTINATION_BUDGET_CREATED: 'DESTINATION_BUDGET_CREATED',
+  DESTINATION_BUDGET_UPDATED: 'DESTINATION_BUDGET_UPDATED',
+  DESTINATION_BUDGET_PUBLISHED: 'DESTINATION_BUDGET_PUBLISHED',
+  DESTINATION_BUDGET_REJECTED: 'DESTINATION_BUDGET_REJECTED',
+  DESTINATION_BUDGET_ARCHIVED: 'DESTINATION_BUDGET_ARCHIVED',
+  SAMPLE_ITINERARY_CREATED: 'SAMPLE_ITINERARY_CREATED',
+  SAMPLE_ITINERARY_UPDATED: 'SAMPLE_ITINERARY_UPDATED',
+  SAMPLE_ITINERARY_PUBLISHED: 'SAMPLE_ITINERARY_PUBLISHED',
+  SAMPLE_ITINERARY_REJECTED: 'SAMPLE_ITINERARY_REJECTED',
+  SAMPLE_ITINERARY_ARCHIVED: 'SAMPLE_ITINERARY_ARCHIVED',
+});
+
+const auditLogSchema = new mongoose.Schema(
+  {
+    actorId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'User',
+      required: true,
+      immutable: true,
+      index: true,
+    },
+    actorRole: {
+      type: String,
+      enum: Object.values(USER_ROLES),
+      required: true,
+      immutable: true,
+    },
+    action: {
+      type: String,
+      enum: Object.values(AUDIT_ACTIONS),
+      required: true,
+      immutable: true,
+      index: true,
+    },
+    entityType: {
+      type: String,
+      enum: Object.values(AUDIT_ENTITY_TYPES),
+      required: true,
+      immutable: true,
+      index: true,
+    },
+    entityId: {
+      type: String,
+      required: true,
+      immutable: true,
+      index: true,
+    },
+    changedFields: {
+      type: [String],
+      default: [],
+      immutable: true,
+    },
+    metadata: {
+      type: mongoose.Schema.Types.Mixed,
+      default: {},
+      immutable: true,
+    },
+    requestId: {
+      type: String,
+      default: null,
+      immutable: true,
+    },
+    createdAt: {
+      type: Date,
+      default: Date.now,
+      immutable: true,
+      index: -1,
+    },
+  },
+  {
+    versionKey: false,
+  }
+);
+
+function rejectMutation() {
+  throw new Error('AuditLog records are immutable and cannot be modified or deleted');
+}
+
+auditLogSchema.pre('updateOne', rejectMutation);
+auditLogSchema.pre('updateMany', rejectMutation);
+auditLogSchema.pre('findOneAndUpdate', rejectMutation);
+auditLogSchema.pre('deleteOne', rejectMutation);
+auditLogSchema.pre('deleteMany', rejectMutation);
+auditLogSchema.pre('findOneAndDelete', rejectMutation);
+
+auditLogSchema.index({ entityType: 1, entityId: 1, createdAt: -1 });
+
+export const AuditLog = mongoose.model('AuditLog', auditLogSchema);

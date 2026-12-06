@@ -1,0 +1,1259 @@
+{
+  "generatedAt": "2026-12-03T17:22:09.712Z",
+  "destinations": {
+    "shimla-himachal-pradesh": [
+      {
+        "publicId": "curated/destinations/shimla-himachal-pradesh-1",
+        "url": "/images/curated/destinations/shimla-himachal-pradesh-1.jpg",
+        "altText": "Christ Church and promenade along The Ridge in Shimla",
+        "caption": "The Ridge and Christ Church overlooking forested hills in Shimla",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Ridge_Shimla_5.jpg",
+        "attribution": "Virusism",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 360074,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:The Ridge Shimla 5.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/shimla-himachal-pradesh-2",
+        "url": "/images/curated/destinations/shimla-himachal-pradesh-2.jpg",
+        "altText": "Heritage narrow-gauge train crossing a hill bridge near Shimla",
+        "caption": "Kalka-Shimla Himalayan mountain railway corridor",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:KSR_Steam_special_at_Taradevi_05-02-13_56.jpeg",
+        "attribution": "No machine-readable author provided. AHEMSLTD~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY 2.5",
+        "mimeType": "image/jpeg",
+        "bytes": 1006494,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:KSR Steam special at Taradevi 05-02-13 56.jpeg",
+        "order": 1
+      }
+    ],
+    "dharamshala-mcleod-ganj": [
+      {
+        "publicId": "curated/destinations/dharamshala-mcleod-ganj-1",
+        "url": "/images/curated/destinations/dharamshala-mcleod-ganj-1.jpg",
+        "altText": "Snow-capped Dhauladhar peaks rising behind McLeod Ganj and Dharamshala",
+        "caption": "Dhauladhar mountain range above McLeod Ganj in Kangra Valley",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:McLeod_Ganj_Dharamkot_Dharmsala_Himachal_Pradesh_India_April_2014.jpg",
+        "attribution": "Rignam Wangkhang",
+        "license": "CC BY 2.0",
+        "mimeType": "image/jpeg",
+        "bytes": 297508,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:McLeod Ganj Dharamkot Dharmsala Himachal Pradesh India April 2014.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/dharamshala-mcleod-ganj-2",
+        "url": "/images/curated/destinations/dharamshala-mcleod-ganj-2.jpg",
+        "altText": "Tibetan Buddhist temple roofs at Tsuglagkhang Complex in McLeod Ganj",
+        "caption": "Monastic courtyard in upper Dharamshala",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namgyal_Monastery_India_Himachal_Pradesh_Mc_Leod_Ganj.jpg",
+        "attribution": "(in search for a new country of residence)",
+        "license": "CC BY-SA 2.0",
+        "mimeType": "image/jpeg",
+        "bytes": 299674,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Namgyal Monastery India Himachal Pradesh Mc Leod Ganj.jpg",
+        "order": 1
+      }
+    ],
+    "spiti-valley-himachal": [
+      {
+        "publicId": "curated/destinations/spiti-valley-himachal-1",
+        "url": "/images/curated/destinations/spiti-valley-himachal-1.jpg",
+        "altText": "Hilltop Key Monastery overlooking the braided Spiti River valley",
+        "caption": "Key Monastery perched above the high-altitude Spiti Valley",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1000_Year_loop.jpg",
+        "attribution": "Pranav perspective",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 274286,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:1000 Year loop.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/spiti-valley-himachal-2",
+        "url": "/images/curated/destinations/spiti-valley-himachal-2.jpg",
+        "altText": "High-altitude desert mountains and cliffs across Spiti Valley",
+        "caption": "Trans-Himalayan cold desert slopes across Spiti",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spiti_River_Kaza_Himachal_Jun18_D72_7232.jpg",
+        "attribution": "This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page , for my information. Please contact me before commercial",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 389983,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Spiti River Kaza Himachal Jun18 D72 7232.jpg",
+        "order": 1
+      }
+    ],
+    "rishikesh-uttarakhand": [
+      {
+        "publicId": "curated/destinations/rishikesh-uttarakhand-1",
+        "url": "/images/curated/destinations/rishikesh-uttarakhand-1.jpg",
+        "altText": "Suspension footbridge spanning the Ganga River in Rishikesh",
+        "caption": "Lakshman Jhula and forested Garhwal foothills in Rishikesh",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rishikesh-Lakshman_Jhula_by_Kaustubh_Nayyar.jpg",
+        "attribution": "KaustubhNayyar",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 234846,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Rishikesh-Lakshman Jhula by Kaustubh Nayyar.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/rishikesh-uttarakhand-2",
+        "url": "/images/curated/destinations/rishikesh-uttarakhand-2.jpg",
+        "altText": "Riverfront steps and temple spires along the Ganga in Rishikesh",
+        "caption": "Ganga riverfront ghats in Rishikesh",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trayambakeshwar_Temple_VK.jpg",
+        "attribution": "VK1983",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 495094,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Trayambakeshwar Temple VK.jpg",
+        "order": 1
+      }
+    ],
+    "nainital-uttarakhand": [
+      {
+        "publicId": "curated/destinations/nainital-uttarakhand-1",
+        "url": "/images/curated/destinations/nainital-uttarakhand-1.jpg",
+        "altText": "Crescent-shaped Naini Lake nestled in wooded Kumaon hills",
+        "caption": "Naini Lake surrounded by forested slopes in Nainital",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Boat_and_The_Lake.jpg",
+        "attribution": "Incorelabs",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 255137,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:The Boat and The Lake.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/nainital-uttarakhand-2",
+        "url": "/images/curated/destinations/nainital-uttarakhand-2.jpg",
+        "altText": "Hillside view overlooking Nainital valley and emerald lake",
+        "caption": "Scenic viewpoint over Nainital lake basin",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nainital_metro.jpg",
+        "attribution": "Skalvanov",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 373288,
+        "wikimediaTitle": "File:Nainital metro.jpg",
+        "verificationStatus": "VERIFIED",
+        "order": 1
+      }
+    ],
+    "auli-uttarakhand": [
+      {
+        "publicId": "curated/destinations/auli-uttarakhand-1",
+        "url": "/images/curated/destinations/auli-uttarakhand-1.jpg",
+        "altText": "Snow-capped Himalayan peaks including Nanda Devi rising above Auli",
+        "caption": "Nanda Devi massif viewed from the alpine slopes of Auli",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nanda_Devi_peak.jpg",
+        "attribution": "Ashwani Kumar",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 134972,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Nanda Devi peak.jpg",
+        "order": 0
+      }
+    ],
+    "jaipur-rajasthan": [
+      {
+        "publicId": "curated/destinations/jaipur-rajasthan-1",
+        "url": "/images/curated/destinations/jaipur-rajasthan-1.jpg",
+        "altText": "Honeycombed pink sandstone facade of Hawa Mahal in the Pink City of Jaipur",
+        "caption": "Hawa Mahal terracotta facade in the Walled City of Jaipur",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg",
+        "attribution": "Chainwit.",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 520075,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:East facade Hawa Mahal Jaipur from ground level (July 2022) - img 01.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/jaipur-rajasthan-2",
+        "url": "/images/curated/destinations/jaipur-rajasthan-2.jpg",
+        "altText": "Jal Mahal sandstone palace rising from Man Sagar Lake in Jaipur",
+        "caption": "Jal Mahal in Man Sagar Lake outside the Walled City of Jaipur",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaipur_03-2016_39_Jal_Mahal_-_Water_Palace.jpg",
+        "attribution": "A.Savin",
+        "license": "FAL",
+        "mimeType": "image/jpeg",
+        "bytes": 248438,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Jaipur 03-2016 39 Jal Mahal - Water Palace.jpg",
+        "order": 1
+      },
+      {
+        "publicId": "curated/destinations/jaipur-rajasthan-3",
+        "url": "/images/curated/destinations/jaipur-rajasthan-3.jpg",
+        "altText": "Ornately painted courtyard and pavilions inside City Palace, Jaipur",
+        "caption": "City Palace historic courtyard in Jaipur",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandra_Mahal,_City_Palace,_Jaipur,_20191218_0951_9043.jpg",
+        "attribution": "Jakub Hałun",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 474170,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Chandra Mahal, City Palace, Jaipur, 20191218 0951 9043.jpg",
+        "order": 2
+      }
+    ],
+    "udaipur-rajasthan": [
+      {
+        "publicId": "curated/destinations/udaipur-rajasthan-1",
+        "url": "/images/curated/destinations/udaipur-rajasthan-1.jpg",
+        "altText": "Palaces and marble pavilions rising above Lake Pichola in Udaipur",
+        "caption": "Lake Pichola and City Palace waterfront in Udaipur",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Udaipur_Lake_India.JPG",
+        "attribution": "Uri Sittan Tripo",
+        "license": "CC BY-SA 3.0",
+        "mimeType": "image/jpeg",
+        "bytes": 290438,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Udaipur Lake India.JPG",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/udaipur-rajasthan-2",
+        "url": "/images/curated/destinations/udaipur-rajasthan-2.jpg",
+        "altText": "Arched balconies and stone facade of Udaipur City Palace",
+        "caption": "City Palace overlooking Lake Pichola",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Udaipur_City_Palace.jpg",
+        "attribution": "Henrik Bennetsen",
+        "license": "CC BY-SA 2.0",
+        "mimeType": "image/jpeg",
+        "bytes": 393805,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Udaipur City Palace.jpg",
+        "order": 1
+      }
+    ],
+    "jaisalmer-rajasthan": [
+      {
+        "publicId": "curated/destinations/jaisalmer-rajasthan-1",
+        "url": "/images/curated/destinations/jaisalmer-rajasthan-1.jpg",
+        "altText": "Golden sandstone battlements of Sonar Quila (Jaisalmer Fort) above desert town",
+        "caption": "Living sandstone fortress of Jaisalmer rising above the Thar Desert",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaisalmer_forteresse.jpg",
+        "attribution": "Gérard Janot",
+        "license": "CC BY-SA 3.0",
+        "mimeType": "image/jpeg",
+        "bytes": 252239,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Jaisalmer forteresse.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/jaisalmer-rajasthan-2",
+        "url": "/images/curated/destinations/jaisalmer-rajasthan-2.jpg",
+        "altText": "Chhatri sandstone pavilion silhouetted against golden sunrise over Gadisar Lake in Jaisalmer",
+        "caption": "Gadisar Lake lakeside pavilion at sunrise in Jaisalmer",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gadisar_lake.jpg",
+        "attribution": "Sanyamgoyal007",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 151390,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Gadisar lake.jpg",
+        "order": 1
+      }
+    ],
+    "jodhpur-rajasthan": [
+      {
+        "publicId": "curated/destinations/jodhpur-rajasthan-1",
+        "url": "/images/curated/destinations/jodhpur-rajasthan-1.jpg",
+        "altText": "Massive sandstone ramparts of Mehrangarh Fort overlooking Jodhpur blue houses",
+        "caption": "Mehrangarh Fort towering above Jodhpur’s indigo old quarters",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mehrangarh_Fort_sanhita.jpg",
+        "attribution": "Sanhitasinha",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 541012,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Mehrangarh Fort sanhita.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/jodhpur-rajasthan-2",
+        "url": "/images/curated/destinations/jodhpur-rajasthan-2.jpg",
+        "altText": "Carved white marble cenotaph of Jaswant Thada near Mehrangarh Fort",
+        "caption": "Jaswant Thada marble memorial in Jodhpur",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaswant_Thada_Dawn.jpg",
+        "attribution": "Flying Pharmacist",
+        "license": "CC BY-SA 3.0",
+        "mimeType": "image/jpeg",
+        "bytes": 285389,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Jaswant Thada Dawn.jpg",
+        "order": 1
+      }
+    ],
+    "munnar-kerala": [
+      {
+        "publicId": "curated/destinations/munnar-kerala-1",
+        "url": "/images/curated/destinations/munnar-kerala-1.jpg",
+        "altText": "Rolling emerald tea estates across misty Western Ghats hills in Munnar",
+        "caption": "Contoured tea gardens across the hills around Munnar",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Munnar_Overview.jpg",
+        "attribution": "Kondephy",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 415933,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Munnar Overview.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/munnar-kerala-2",
+        "url": "/images/curated/destinations/munnar-kerala-2.jpg",
+        "altText": "Forested reservoir shoreline at Mattupetty near Munnar",
+        "caption": "Mattupetty valley reservoir in Idukki district",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mattupetty_Lake_View.jpg",
+        "attribution": "Ingo Mehling",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 242118,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Mattupetty Lake View.jpg",
+        "order": 1
+      }
+    ],
+    "alleppey-kerala": [
+      {
+        "publicId": "curated/destinations/alleppey-kerala-1",
+        "url": "/images/curated/destinations/alleppey-kerala-1.jpg",
+        "altText": "Traditional wooden kettuvallam houseboat cruising palm-lined Alappuzha backwaters",
+        "caption": "Palm-fringed canals and traditional houseboats in Alleppey",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alappuzha_Boat_Beauty_W.jpg",
+        "attribution": "Augustus Binu / facebook",
+        "license": "CC BY-SA 3.0",
+        "mimeType": "image/jpeg",
+        "bytes": 361136,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Alappuzha Boat Beauty W.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/alleppey-kerala-2",
+        "url": "/images/curated/destinations/alleppey-kerala-2.jpg",
+        "altText": "Wooden kettuvallam houseboats and boats along coconut-lined Alappuzha backwaters",
+        "caption": "Alappuzha backwaters canal network in Kerala",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Backwaters_of_Alleppey.jpg",
+        "attribution": "Antonysamy Xavier",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 278156,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Backwaters of Alleppey.jpg",
+        "order": 1
+      }
+    ],
+    "wayanad-kerala": [
+      {
+        "publicId": "curated/destinations/wayanad-kerala-1",
+        "url": "/images/curated/destinations/wayanad-kerala-1.jpg",
+        "altText": "Cloud-draped forested hills around Chembra in Wayanad, Kerala",
+        "caption": "Western Ghats mist and green slopes in Wayanad",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue,_Green_%26_White.jpg",
+        "attribution": "Karkiabhijeet",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 398478,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Blue, Green & White.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/wayanad-kerala-2",
+        "url": "/images/curated/destinations/wayanad-kerala-2.jpg",
+        "altText": "Forested islands across Banasura Sagar reservoir in Wayanad",
+        "caption": "Banasura Sagar hills and reservoir in Wayanad",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banasurasagar_Main_Dam.jpg",
+        "attribution": "KSEB",
+        "license": "CC BY-SA 2.5",
+        "mimeType": "image/jpeg",
+        "bytes": 164042,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Banasurasagar Main Dam.jpg",
+        "order": 1
+      }
+    ],
+    "fort-kochi-kerala": [
+      {
+        "publicId": "curated/destinations/fort-kochi-kerala-1",
+        "url": "/images/curated/destinations/fort-kochi-kerala-1.jpg",
+        "altText": "Cantilevered wooden Chinese fishing nets along the Fort Kochi shoreline",
+        "caption": "Historic cantilevered Chinese fishing nets at Fort Kochi",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kochi,_Fishing_nets_at_sunset,_Kerala,_India.jpg",
+        "attribution": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 181103,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Kochi, Fishing nets at sunset, Kerala, India.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/fort-kochi-kerala-2",
+        "url": "/images/curated/destinations/fort-kochi-kerala-2.jpg",
+        "altText": "Twin Gothic spires and white facade of Santa Cruz Cathedral Basilica in Fort Kochi",
+        "caption": "Santa Cruz Cathedral Basilica landmark in Fort Kochi",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Cruz_Basilica_Kochi.jpg",
+        "attribution": "Ingo Mehling",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 183357,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Santa Cruz Basilica Kochi.jpg",
+        "order": 1
+      }
+    ],
+    "north-goa-india": [
+      {
+        "publicId": "curated/destinations/north-goa-india-1",
+        "url": "/images/curated/destinations/north-goa-india-1.jpg",
+        "altText": "Laterite ramparts and lighthouse at Fort Aguada overlooking the Arabian Sea in North Goa",
+        "caption": "Fort Aguada coastal headland in North Goa",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_aguada.jpg",
+        "attribution": "Nanasur at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "mimeType": "image/jpeg",
+        "bytes": 455189,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Fort aguada.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/north-goa-india-2",
+        "url": "/images/curated/destinations/north-goa-india-2.jpg",
+        "altText": "Laterite walls of Chapora Fort overlooking Vagator coast in North Goa",
+        "caption": "Chapora headland overlooking North Goa beaches",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chapora_fort_25012016.jpg",
+        "attribution": "Nikhilb239",
+        "license": "CC BY 3.0",
+        "mimeType": "image/jpeg",
+        "bytes": 200294,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Chapora fort 25012016.jpg",
+        "order": 1
+      }
+    ],
+    "south-goa-india": [
+      {
+        "publicId": "curated/destinations/south-goa-india-1",
+        "url": "/images/curated/destinations/south-goa-india-1.jpg",
+        "altText": "Palm-fringed crescent cove of Palolem Beach in South Goa",
+        "caption": "Calm crescent shoreline of Palolem in South Goa",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palolem_Beach,_South_Goa.jpg",
+        "attribution": "iMahesh",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 182787,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Palolem Beach, South Goa.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/south-goa-india-2",
+        "url": "/images/curated/destinations/south-goa-india-2.jpg",
+        "altText": "Quiet golden sand stretch and coastal headland at Agonda Beach, South Goa",
+        "caption": "Agonda coastline in South Goa",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agonda_beach.JPG",
+        "attribution": "Sobarwiki",
+        "license": "Public domain",
+        "mimeType": "image/jpeg",
+        "bytes": 158142,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Agonda beach.JPG",
+        "order": 1
+      }
+    ],
+    "hampi-karnataka": [
+      {
+        "publicId": "curated/destinations/hampi-karnataka-1",
+        "url": "/images/curated/destinations/hampi-karnataka-1.jpg",
+        "altText": "Tall tiered gopuram of Virupaksha Temple set amid Hampi granite boulders",
+        "caption": "Virupaksha Temple complex anchored along the Tungabhadra in Hampi",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Complex_of_Virupaksha_Temple,_Hampi_(04).jpg",
+        "attribution": "iMahesh",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 274641,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Complex of Virupaksha Temple, Hampi (04).jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/hampi-karnataka-2",
+        "url": "/images/curated/destinations/hampi-karnataka-2.jpg",
+        "altText": "Multi-arched Indo-Islamic Lotus Mahal pavilion in the Royal Enclosure at Hampi",
+        "caption": "Lotus Mahal pavilion in Hampi ruins",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Lotus_Mahal.jpg",
+        "attribution": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 466487,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Hampi, India, Lotus Mahal.jpg",
+        "order": 1
+      }
+    ],
+    "coorg-kodagu-karnataka": [
+      {
+        "publicId": "curated/destinations/coorg-kodagu-karnataka-1",
+        "url": "/images/curated/destinations/coorg-kodagu-karnataka-1.jpg",
+        "altText": "Abbey Falls cascading through misty coffee and forest slopes in Kodagu",
+        "caption": "Abbey Falls amidst Western Ghats estates in Coorg",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abbey_Falls_New.jpg",
+        "attribution": "Santhoshkumar Sugumar",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 213319,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Abbey Falls New.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/coorg-kodagu-karnataka-2",
+        "url": "/images/curated/destinations/coorg-kodagu-karnataka-2.jpg",
+        "altText": "Mist-touched Western Ghats shola ridges across Kodagu district",
+        "caption": "Highland valley vistas in Kodagu (Coorg)",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tadiandamol_Valley,_Western_Ghats.jpg",
+        "attribution": "Jyotirmoy",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 354301,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Tadiandamol Valley, Western Ghats.jpg",
+        "order": 1
+      }
+    ],
+    "mysuru-karnataka": [
+      {
+        "publicId": "curated/destinations/mysuru-karnataka-1",
+        "url": "/images/curated/destinations/mysuru-karnataka-1.jpg",
+        "altText": "Domes, arches, and lawns of Amba Vilas Palace in Mysuru",
+        "caption": "Mysuru Palace complex in southern Karnataka",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_Morning.jpg",
+        "attribution": "Muhammad Mahdi Karim",
+        "license": "GFDL 1.2",
+        "mimeType": "image/jpeg",
+        "bytes": 226488,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Mysore Palace Morning.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/mysuru-karnataka-2",
+        "url": "/images/curated/destinations/mysuru-karnataka-2.jpg",
+        "altText": "Temple tower atop Chamundi Hill overlooking Mysuru",
+        "caption": "Chamundi Hill landmark above Mysuru",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamundeshwari_Temple_atop_Chamundi_Hills.jpg",
+        "attribution": "Saravana Kumar",
+        "license": "CC BY-SA 3.0",
+        "mimeType": "image/jpeg",
+        "bytes": 282508,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Chamundeshwari Temple atop Chamundi Hills.jpg",
+        "order": 1
+      }
+    ],
+    "ooty-coonoor-tamil-nadu": [
+      {
+        "publicId": "curated/destinations/ooty-coonoor-tamil-nadu-1",
+        "url": "/images/curated/destinations/ooty-coonoor-tamil-nadu-1.jpg",
+        "altText": "Blue mountain passenger train curving through green Nilgiri hills toward Ooty",
+        "caption": "Nilgiri Mountain Railway winding between Coonoor and Ooty",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMR_train_at_Ketti_05-02-26_75.jpeg",
+        "attribution": "A.M.Hurrell (photo) No machine-readable author provided. AHEMSLTD~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY 2.5",
+        "mimeType": "image/jpeg",
+        "bytes": 644011,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:NMR train at Ketti 05-02-26 75.jpeg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/ooty-coonoor-tamil-nadu-2",
+        "url": "/images/curated/destinations/ooty-coonoor-tamil-nadu-2.jpg",
+        "altText": "Nilgiri tea estates terraced across steep misty hillsides near Coonoor",
+        "caption": "Nilgiri Biosphere tea hills around Coonoor",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coonoor.JPG",
+        "attribution": "Robinder Uppal",
+        "license": "CC BY-SA 3.0",
+        "mimeType": "image/jpeg",
+        "bytes": 417094,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Coonoor.JPG",
+        "order": 1
+      }
+    ],
+    "mahabalipuram-tamil-nadu": [
+      {
+        "publicId": "curated/destinations/mahabalipuram-tamil-nadu-1",
+        "url": "/images/curated/destinations/mahabalipuram-tamil-nadu-1.jpg",
+        "altText": "7th-century carved granite Shore Temple beside the Bay of Bengal in Mahabalipuram",
+        "caption": "Pallava-era Shore Temple along the Coromandel Coast",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg",
+        "attribution": "Swarna1311",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 271581,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Shore Temple -Mamallapuram -Tamil Nadu -N-TN-C55.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/mahabalipuram-tamil-nadu-2",
+        "url": "/images/curated/destinations/mahabalipuram-tamil-nadu-2.jpg",
+        "altText": "Monolithic stone-carved Pancha Rathas shrine monuments in Mahabalipuram",
+        "caption": "Rock-cut Pancha Rathas complex in Mahabalipuram",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Five_Rathas_at_Mahaballipuram,Tamil_Nadu.jpg",
+        "attribution": "Arupparia",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 315060,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Five Rathas at Mahaballipuram,Tamil Nadu.jpg",
+        "order": 1
+      }
+    ],
+    "madurai-tamil-nadu": [
+      {
+        "publicId": "curated/destinations/madurai-tamil-nadu-1",
+        "url": "/images/curated/destinations/madurai-tamil-nadu-1.jpg",
+        "altText": "Sculpted multicolored gopuram towers of Meenakshi Amman Temple in Madurai",
+        "caption": "Meenakshi Amman Temple skyline in Madurai",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg",
+        "attribution": "எஸ்ஸார்",
+        "license": "CC BY 3.0",
+        "mimeType": "image/jpeg",
+        "bytes": 296627,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:An aerial view of Madurai city from atop of Meenakshi Amman temple.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/madurai-tamil-nadu-2",
+        "url": "/images/curated/destinations/madurai-tamil-nadu-2.jpg",
+        "altText": "Elaborately painted stucco sculptures on a towering Madurai temple gopuram",
+        "caption": "Detail of sculpted Dravidian gopuram in Madurai",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madurai_Meenakshi_Amman_Koil_Temple_Tower.JPG",
+        "attribution": "Rahuljeswin",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 107678,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Madurai Meenakshi Amman Koil Temple Tower.JPG",
+        "order": 1
+      }
+    ],
+    "aurangabad-ajanta-ellora": [
+      {
+        "publicId": "curated/destinations/aurangabad-ajanta-ellora-1",
+        "url": "/images/curated/destinations/aurangabad-ajanta-ellora-1.jpg",
+        "altText": "Crescent volcanic cliffside housing ancient rock-cut Buddhist Ajanta Caves",
+        "caption": "Ajanta Caves carved into the Waghora River amphitheater",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ajanta_(63).jpg",
+        "attribution": "No machine-readable author provided. Soman assumed (based on copyright claims).",
+        "license": "CC BY 2.5",
+        "mimeType": "image/jpeg",
+        "bytes": 318696,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Ajanta (63).jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/aurangabad-ajanta-ellora-2",
+        "url": "/images/curated/destinations/aurangabad-ajanta-ellora-2.jpg",
+        "altText": "White marble dome and formal gardens of Bibi Ka Maqbara in Aurangabad",
+        "caption": "Bibi Ka Maqbara monument in Aurangabad",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Tomb_of_Dilras_Banu_Begum.jpg",
+        "attribution": "Ameya Kulkarni",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 298457,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:The Tomb of Dilras Banu Begum.jpg",
+        "order": 1
+      }
+    ],
+    "mahabaleshwar-panchgani": [
+      {
+        "publicId": "curated/destinations/mahabaleshwar-panchgani-1",
+        "url": "/images/curated/destinations/mahabaleshwar-panchgani-1.jpg",
+        "altText": "Hilltop stone fortifications of Pratapgad overlooking Sahyadri valleys near Mahabaleshwar",
+        "caption": "Pratapgad Fort along the Western Ghats ridge near Mahabaleshwar",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pratapgad_The_Fort_of_Valour.jpg",
+        "attribution": "Neeraj Rane",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 388093,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Pratapgad The Fort of Valour.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/mahabaleshwar-panchgani-2",
+        "url": "/images/curated/destinations/mahabaleshwar-panchgani-2.jpg",
+        "altText": "Volcanic laterite plateau overlooking Sahyadri ridges at Panchgani",
+        "caption": "Sahyadri valley vistas around Panchgani and Mahabaleshwar",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panchghani_Hill.jpg",
+        "attribution": "Akhilesh Dasgupta",
+        "license": "CC BY-SA 2.0",
+        "mimeType": "image/jpeg",
+        "bytes": 408074,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Panchghani Hill.jpg",
+        "order": 1
+      }
+    ],
+    "gangtok-sikkim": [
+      {
+        "publicId": "curated/destinations/gangtok-sikkim-1",
+        "url": "/images/curated/destinations/gangtok-sikkim-1.jpg",
+        "altText": "High-altitude glacial Tsomgo Lake bordered by steep Sikkim ridges above Gangtok",
+        "caption": "Tsomgo (Changu) glacial lake in East Sikkim near Gangtok",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg",
+        "attribution": "Indrajit Das",
+        "license": "CC BY 3.0",
+        "mimeType": "image/jpeg",
+        "bytes": 359619,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Tsongmo Lake or Changu Lake - East Sikkim.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/gangtok-sikkim-2",
+        "url": "/images/curated/destinations/gangtok-sikkim-2.jpg",
+        "altText": "Vibrant traditional roofs and courtyard of Rumtek Monastery near Gangtok",
+        "caption": "Rumtek Monastery near Gangtok",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rumtek_Monastery_alias_Dharma_Chakra_Centre_near_Gangtok,_East_Sikkim_09.jpg",
+        "attribution": "Anjan Kumar Kundu",
+        "license": "CC BY 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 354726,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Rumtek Monastery alias Dharma Chakra Centre near Gangtok, East Sikkim 09.jpg",
+        "order": 1
+      }
+    ],
+    "pelling-sikkim": [
+      {
+        "publicId": "curated/destinations/pelling-sikkim-1",
+        "url": "/images/curated/destinations/pelling-sikkim-1.jpg",
+        "altText": "Snow-crowned Kangchenjunga peaks towering above misty West Sikkim ridges from Pelling",
+        "caption": "Kangchenjunga massif rising above Pelling ridges",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_over_Kangchenjunga.jpg",
+        "attribution": "Santanu Paul",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 708476,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Sunrise over Kangchenjunga.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/pelling-sikkim-2",
+        "url": "/images/curated/destinations/pelling-sikkim-2.jpg",
+        "altText": "Hilltop Himalayan monastic architecture at Pemayangtse near Pelling",
+        "caption": "Historic Pemayangtse Monastery in West Sikkim",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pemayangtse_Monastery,_Pelling,_West_Sikkim_13.jpg",
+        "attribution": "Amitabha Gupta",
+        "license": "CC BY 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 329540,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Pemayangtse Monastery, Pelling, West Sikkim 13.jpg",
+        "order": 1
+      }
+    ],
+    "shillong-sohra-meghalaya": [
+      {
+        "publicId": "curated/destinations/shillong-sohra-meghalaya-1",
+        "url": "/images/curated/destinations/shillong-sohra-meghalaya-1.jpg",
+        "altText": "Nohkalikai waterfall plunging into a turquoise pool from Khasi Hills limestone cliffs",
+        "caption": "Nohkalikai Falls near Sohra (Cherrapunji) in Meghalaya",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NohKaLikai_Falls_V2_Wiki.jpg",
+        "attribution": "Vikramjit Kakati",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 625993,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:NohKaLikai Falls V2 Wiki.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/shillong-sohra-meghalaya-2",
+        "url": "/images/curated/destinations/shillong-sohra-meghalaya-2.jpg",
+        "altText": "Pine-covered islands across Umiam Lake along the highway to Shillong",
+        "caption": "Umiam Lake in Meghalaya’s Khasi Hills",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Umiam_Lake,_Shillong,_Meghalaya.jpg",
+        "attribution": "Prof. Vikramjit Kakati",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 196774,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Umiam Lake, Shillong, Meghalaya.jpg",
+        "order": 1
+      }
+    ],
+    "kaziranga-assam": [
+      {
+        "publicId": "curated/destinations/kaziranga-assam-1",
+        "url": "/images/curated/destinations/kaziranga-assam-1.jpg",
+        "altText": "Brahmaputra floodplain grasslands and wetland beels in Kaziranga National Park",
+        "caption": "Tall elephant-grass floodplains across Kaziranga, Assam",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beauty_of_Kaziranga_National_Park.jpg",
+        "attribution": "Diganta Talukdar",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 357792,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Beauty of Kaziranga National Park.jpg",
+        "order": 0
+      }
+    ],
+    "tawang-arunachal-pradesh": [
+      {
+        "publicId": "curated/destinations/tawang-arunachal-pradesh-1",
+        "url": "/images/curated/destinations/tawang-arunachal-pradesh-1.jpg",
+        "altText": "Hilltop Tawang Monastery complex surrounded by steep eastern Himalayan slopes",
+        "caption": "17th-century Tawang Monastery overlooking the Tawang Chu valley",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:TawangMonastery.jpg",
+        "attribution": "Rumelade",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 616463,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:TawangMonastery.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/tawang-arunachal-pradesh-2",
+        "url": "/images/curated/destinations/tawang-arunachal-pradesh-2.jpg",
+        "altText": "High mountain pass glacial lake framed by snowy eastern Himalayan ridges",
+        "caption": "Sela Pass alpine gateway on the route to Tawang",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tawang_Gate.jpg",
+        "attribution": "Dhrubazaanphotography",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 378254,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Tawang Gate.jpg",
+        "order": 1
+      }
+    ],
+    "leh-ladakh-india": [
+      {
+        "publicId": "curated/destinations/leh-ladakh-india-1",
+        "url": "/images/curated/destinations/leh-ladakh-india-1.jpg",
+        "altText": "High-altitude turquoise Pangong Tso ringed by arid Ladakh peaks",
+        "caption": "Pangong Tso stretching across high trans-Himalayan valleys in Ladakh",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Pangong_lake_ladakh.jpg",
+        "attribution": "Harsh243919",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 333176,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Blue Pangong lake ladakh.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/leh-ladakh-india-2",
+        "url": "/images/curated/destinations/leh-ladakh-india-2.jpg",
+        "altText": "Nine-story historic Leh Palace rising above Leh town and the Indus Valley",
+        "caption": "Leh Palace overlooking the trans-Himalayan town of Leh",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leh_Palace_2011.jpg",
+        "attribution": "KennyOMG",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 454448,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Leh Palace 2011.jpg",
+        "order": 1
+      }
+    ],
+    "darjeeling-west-bengal": [
+      {
+        "publicId": "curated/destinations/darjeeling-west-bengal-2",
+        "url": "/images/curated/destinations/darjeeling-west-bengal-2.jpg",
+        "altText": "Heritage narrow-gauge Darjeeling Himalayan Railway passenger train curving through hill streets",
+        "caption": "Darjeeling Himalayan Railway heritage line",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darjeeling_Himalayan_Railway,toy_train_(3).jpg",
+        "attribution": "Syed Sajidul Islam",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 383318,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Darjeeling Himalayan Railway,toy train (3).jpg",
+        "order": 1
+      }
+    ],
+    "varanasi-uttar-pradesh": [
+      {
+        "publicId": "curated/destinations/varanasi-uttar-pradesh-1",
+        "url": "/images/curated/destinations/varanasi-uttar-pradesh-1.jpg",
+        "altText": "Sandstone riverfront ghats and wooden rowboats moored along the Ganga in Varanasi",
+        "caption": "Historic Ganga riverfront ghats at sunrise in Varanasi",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahilya_Ghat_by_the_Ganges,_Varanasi.jpg",
+        "attribution": "Ken Wieland",
+        "license": "CC BY-SA 2.0",
+        "mimeType": "image/jpeg",
+        "bytes": 435955,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Ahilya Ghat by the Ganges, Varanasi.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/varanasi-uttar-pradesh-2",
+        "url": "/images/curated/destinations/varanasi-uttar-pradesh-2.jpg",
+        "altText": "Carved stone and brick Dhamek Stupa surrounded by parkland in Sarnath",
+        "caption": "Dhamek Stupa at historic Sarnath near Varanasi",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Dhamek_Stupa_,_500_CE_,Sarnath,_Varanasi_Uttar_Pradesh.jpg",
+        "attribution": "SpeakingArch",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 114317,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:The Dhamek Stupa , 500 CE ,Sarnath, Varanasi Uttar Pradesh.jpg",
+        "order": 1
+      }
+    ],
+    "havelock-island-andaman": [
+      {
+        "publicId": "curated/destinations/havelock-island-andaman-1",
+        "url": "/images/curated/destinations/havelock-island-andaman-1.jpg",
+        "altText": "Turquoise Andaman Sea waters and white sand bordered by tropical trees on Swaraj Dweep",
+        "caption": "Coastal bays and turquoise reefs on Swaraj Dweep (Havelock Island)",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Havelock,_Andaman_%26_Nicobar_Islands.JPG",
+        "attribution": "Dr. K. Vedhagiri",
+        "license": "CC BY-SA 3.0",
+        "mimeType": "image/jpeg",
+        "bytes": 241629,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Havelock, Andaman & Nicobar Islands.JPG",
+        "order": 0
+      },
+      {
+        "publicId": "curated/destinations/havelock-island-andaman-2",
+        "url": "/images/curated/destinations/havelock-island-andaman-2.jpg",
+        "altText": "Coral sand cove and calm Andaman Sea shallows on Swaraj Dweep",
+        "caption": "Andaman Sea coastal shallows at Havelock Island",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Havelock_Island,_Elephant_Beach,_Tree,_Andamans.jpg",
+        "attribution": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 356368,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Havelock Island, Elephant Beach, Tree, Andamans.jpg",
+        "order": 1
+      }
+    ]
+  },
+  "attractions": {
+    "amber-fort-jaipur": [
+      {
+        "publicId": "curated/attractions/amber-fort-jaipur-1",
+        "url": "/images/curated/attractions/amber-fort-jaipur-1.jpg",
+        "altText": "Hilltop sandstone ramparts of Amber Fort reflected in Maota Lake near Jaipur",
+        "caption": "Amber Fort (Amer Fort) rising above Maota Lake",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaipur_03-2016_02_Amber_Fort.jpg",
+        "attribution": "A.Savin",
+        "license": "FAL",
+        "mimeType": "image/jpeg",
+        "bytes": 267337,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Jaipur 03-2016 02 Amber Fort.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/attractions/amber-fort-jaipur-2",
+        "url": "/images/curated/attractions/amber-fort-jaipur-2.jpg",
+        "altText": "Intricate inlaid mirror ceiling and walls inside Sheesh Mahal at Amber Fort",
+        "caption": "Sheesh Mahal mirror chambers inside Amber Fort",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sheesh_Mahal_Amber_Jaipur.jpg",
+        "attribution": "VIJENDRASINGHISKING",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 496560,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Sheesh Mahal Amber Jaipur.jpg",
+        "order": 1
+      }
+    ],
+    "jantar-mantar-jaipur": [
+      {
+        "publicId": "curated/attractions/jantar-mantar-jaipur-1",
+        "url": "/images/curated/attractions/jantar-mantar-jaipur-1.jpg",
+        "altText": "Monumental limestone sundial Samrat Yantra at Jantar Mantar observatory in Jaipur",
+        "caption": "Samrat Yantra astronomical sundial at Jantar Mantar, Jaipur",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doors_of_Jantar_Mantar.jpg",
+        "attribution": "Sudipta Maulik",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 122153,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Doors of Jantar Mantar.jpg",
+        "order": 0
+      }
+    ],
+    "vittala-temple-hampi": [
+      {
+        "publicId": "curated/attractions/vittala-temple-hampi-1",
+        "url": "/images/curated/attractions/vittala-temple-hampi-1.jpg",
+        "altText": "Finely carved granite Stone Chariot shrine at Vittala Temple Complex in Hampi",
+        "caption": "Iconic monolithic Stone Chariot inside Vittala Temple, Hampi",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iconic_Stone_Chariot_@_Vittala_Temple,_Hampi,_Karnataka.jpg",
+        "attribution": "Ram Nagesh Thota",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 465973,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Iconic Stone Chariot @ Vittala Temple, Hampi, Karnataka.jpg",
+        "order": 0
+      }
+    ],
+    "eravikulam-national-park-munnar": [
+      {
+        "publicId": "curated/attractions/eravikulam-national-park-munnar-1",
+        "url": "/images/curated/attractions/eravikulam-national-park-munnar-1.jpg",
+        "altText": "Endangered Nilgiri tahr on high-elevation rocky grasslands in Eravikulam National Park",
+        "caption": "Nilgiri tahr in the protected grasslands of Eravikulam National Park",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nilgiri_tahr_(Nilgiritragus_hylocrius)_female.jpg",
+        "attribution": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 579789,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Nilgiri tahr (Nilgiritragus hylocrius) female.jpg",
+        "order": 0
+      },
+      {
+        "publicId": "curated/attractions/eravikulam-national-park-munnar-2",
+        "url": "/images/curated/attractions/eravikulam-national-park-munnar-2.jpg",
+        "altText": "Rolling high-altitude shola hills inside Eravikulam National Park near Munnar",
+        "caption": "High-elevation Rajamala slopes in Eravikulam National Park",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nilgiri_Thar_Rajamala_1.jpg",
+        "attribution": "Sivahari",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 170200,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Nilgiri Thar Rajamala 1.jpg",
+        "order": 1
+      }
+    ],
+    "thiksey-monastery-ladakh": [
+      {
+        "publicId": "curated/attractions/thiksey-monastery-ladakh-1",
+        "url": "/images/curated/attractions/thiksey-monastery-ladakh-1.jpg",
+        "altText": "Tiered white and ochre buildings of Thiksey Monastery built along a hillside above the Indus Valley",
+        "caption": "Thiksey Gompa overlooking the Indus floodplains in Ladakh",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thikse_Monastery_.jpg",
+        "attribution": "Aksveer",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 304593,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Thikse Monastery .jpg",
+        "order": 0
+      }
+    ],
+    "kaziranga-kohora-range": [
+      {
+        "publicId": "curated/attractions/kaziranga-kohora-range-1",
+        "url": "/images/curated/attractions/kaziranga-kohora-range-1.jpg",
+        "altText": "Indian one-horned rhinoceros standing amid tall wetlands in Kaziranga Kohora Range",
+        "caption": "One-horned rhinoceros in the Kohora wetland range of Kaziranga",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_13.jpg",
+        "attribution": "Tisha Mukherjee",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 501475,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Indian rhinoceros in Kaziranga National Park March 2025 by Tisha Mukherjee 13.jpg",
+        "order": 0
+      }
+    ],
+    "nongriat-root-bridge-sohra": [
+      {
+        "publicId": "curated/attractions/nongriat-root-bridge-sohra-1",
+        "url": "/images/curated/attractions/nongriat-root-bridge-sohra-1.jpg",
+        "altText": "Two-tiered living root bridge woven across a clear forest stream in Nongriat, Meghalaya",
+        "caption": "Nongriat Double Decker Living Root Bridge in East Khasi Hills",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Living_root_bridges,_Nongriat_village,_Meghalaya2.jpg",
+        "attribution": "Arshiya Urveeja Bose",
+        "license": "CC BY 2.0",
+        "mimeType": "image/jpeg",
+        "bytes": 521252,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Living root bridges, Nongriat village, Meghalaya2.jpg",
+        "order": 0
+      }
+    ],
+    "dashashwamedh-ghat-varanasi": [
+      {
+        "publicId": "curated/attractions/dashashwamedh-ghat-varanasi-1",
+        "url": "/images/curated/attractions/dashashwamedh-ghat-varanasi-1.jpg",
+        "altText": "Riverfront stone steps, umbrellas, and wooden boats at Dashashwamedh Ghat in Varanasi",
+        "caption": "Dashashwamedh Ghat along the Ganga riverfront in Varanasi",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dasaswamedh_ghat-varanasi_india-andres_larin.jpg",
+        "attribution": "Saaremees",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 314091,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Dasaswamedh ghat-varanasi india-andres larin.jpg",
+        "order": 0
+      }
+    ],
+    "kailasa-temple-ellora": [
+      {
+        "publicId": "curated/attractions/kailasa-temple-ellora-1",
+        "url": "/images/curated/attractions/kailasa-temple-ellora-1.jpg",
+        "altText": "Monolithic basalt-carved Kailasa Temple standing inside the Ellora Cave 16 rock courtyard",
+        "caption": "Single-rock excavated Kailasa Temple at Ellora Caves",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Courtyard_and_Mahabharata_Reliefs_at_the_Kailasa_Temple,_Ellora_01.jpg",
+        "attribution": "Rohit Sharma",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 334898,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Courtyard and Mahabharata Reliefs at the Kailasa Temple, Ellora 01.jpg",
+        "order": 0
+      }
+    ],
+    "radhanagar-beach-havelock": [
+      {
+        "publicId": "curated/attractions/radhanagar-beach-havelock-1",
+        "url": "/images/curated/attractions/radhanagar-beach-havelock-1.jpg",
+        "altText": "Sweeping white sand shore and forest edge at Radhanagar Beach on Swaraj Dweep",
+        "caption": "Radhanagar Beach (Beach No. 7) on Havelock Island",
+        "sourceType": "CURATED_PHOTOGRAPH",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radha_Nagar_beach,_Havelock_Island,_Andamn,_India-_Sun_set_view.jpg",
+        "attribution": "Harvinder Chandigarh",
+        "license": "CC BY-SA 4.0",
+        "mimeType": "image/jpeg",
+        "bytes": 233756,
+        "verificationStatus": "VERIFIED",
+        "wikimediaTitle": "File:Radha Nagar beach, Havelock Island, Andamn, India- Sun set view.jpg",
+        "order": 0
+      }
+    ]
+  },
+  "existingAssets": {
+    "kyoto-cultural-basin": {
+      "publicId": "demo/kyoto-cultural-basin",
+      "url": "/images/destinations/kyoto.jpg",
+      "altText": "Historic wooden pagoda and machiya rooftops framed by autumn foliage in Kyoto",
+      "caption": "Generated editorial visual inspired by historic Higashiyama streets in Kyoto",
+      "sourceType": "AI_GENERATED",
+      "sourceUrl": "",
+      "attribution": "Wanderwise AI Image Studio (Project Internal Asset)",
+      "license": "Internal Project Asset",
+      "verificationStatus": "VERIFIED",
+      "mimeType": "image/jpeg"
+    },
+    "manali-alpine-escape": {
+      "publicId": "demo/manali-alpine-escape",
+      "url": "/images/destinations/manali.jpg",
+      "altText": "Himalayan alpine valley with cedar forests and mountain river in Manali",
+      "caption": "Generated editorial visual representing Himalayan pine valleys around Manali",
+      "sourceType": "AI_GENERATED",
+      "sourceUrl": "",
+      "attribution": "Wanderwise AI Image Studio (Project Internal Asset)",
+      "license": "Internal Project Asset",
+      "verificationStatus": "VERIFIED",
+      "mimeType": "image/jpeg"
+    }
+  }
+}

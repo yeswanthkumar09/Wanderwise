@@ -1,0 +1,105 @@
+/**
+ * Wanderwise Centralized Design Tokens
+ * Single source of truth for JS/React consumers and documentation reference.
+ */
+export const WANDERWISE_TOKENS = {
+  colors: {
+    light: {
+      forestGreen: '#173F35',
+      pineGreen: '#285B49',
+      sage: '#DDE8D9',
+      warmIvory: '#F5F2E9',
+      warmSand: '#E7DFD0',
+      terracotta: '#D88956',
+      charcoal: '#242A27',
+      mutedGrayGreen: '#78827B',
+      softBorder: '#E3E6E0',
+      card: '#FAF8F3',
+      elevatedCard: '#FFFFFF',
+    },
+    dark: {
+      mainBackground: '#111714',
+      sidebar: '#161F1B',
+      card: '#1C2721',
+      elevatedCard: '#24312A',
+      primaryGreen: '#82B69A',
+      secondaryGreen: '#426C56',
+      primaryText: '#F0F3EF',
+      secondaryText: '#A6B3AA',
+      border: '#2D3932',
+      accent: '#D99A70',
+    },
+    semantic: {
+      success: '#38835B',
+      warning: '#D59A42',
+      error: '#C95B54',
+      info: '#527FA8',
+    },
+  },
+  typography: {
+    fonts: {
+      body: 'Manrope, system-ui, -apple-system, sans-serif',
+      display: '"DM Serif Display", Georgia, serif',
+    },
+    scale: {
+      displayHero: { size: 'clamp(2.25rem, 4vw, 3.25rem)', lineHeight: '1.1', font: 'display' },
+      editorialTitle: { size: 'clamp(1.75rem, 2.8vw, 2.35rem)', lineHeight: '1.15', font: 'display' },
+      sectionHeading: { size: '1.375rem', lineHeight: '1.25', font: 'display' },
+      cardTitle: { size: '1.0625rem', lineHeight: '1.35', font: 'body' },
+      body: { size: '0.9375rem', lineHeight: '1.6', font: 'body' },
+      caption: { size: '0.8125rem', lineHeight: '1.45', font: 'body' },
+      overline: { size: '0.75rem', lineHeight: '1.3', font: 'body', letterSpacing: '0.08em' },
+    },
+  },
+  spacing: {
+    baseUnit: '4px',
+    scale: {
+      1: '4px',
+      2: '8px',
+      3: '12px',
+      4: '16px',
+      5: '20px',
+      6: '24px',
+      8: '32px',
+      10: '40px',
+      12: '48px',
+      16: '64px',
+      20: '80px',
+      24: '96px',
+    },
+  },
+  radii: {
+    control: '12px',
+    cardSm: '14px',
+    cardMd: '18px',
+    cardLg: '22px',
+    pill: '9999px',
+  },
+  breakpoints: {
+    sm: '640px',
+    md: '768px',
+    lg: '1024px',
+    xl: '1280px',
+    '2xl': '1536px',
+  },
+  containers: {
+    narrow: '640px',
+    content: '1120px',
+    wide: '1360px',
+    shell: '1440px',
+  },
+  zIndex: {
+    base: 0,
+    dropdown: 20,
+    sticky: 30,
+    sidebar: 40,
+    overlay: 50,
+    modal: 60,
+    toast: 70,
+  },
+  durations: {
+    fast: 150,
+    normal: 220,
+    slow: 320,
+  },
+};

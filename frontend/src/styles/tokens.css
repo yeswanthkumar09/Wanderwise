@@ -1,0 +1,84 @@
+/* ==========================================================================
+   Wanderwise Centralized CSS Design Tokens
+   Light Theme (Warm Ivory & Forest Green) + Dark Theme (Deep Woodland)
+   ========================================================================== */
+
+:root {
+  /* Light Theme Surface & Ink Tokens */
+  --ww-bg: #F5F2E9;
+  --ww-sidebar: #FAF8F3;
+  --ww-card: #FAF8F3;
+  --ww-elevated: #FFFFFF;
+  --ww-soft: #E7DFD0;
+  --ww-border: #E3E6E0;
+
+  --ww-text-primary: #242A27;
+  --ww-text-secondary: #78827B;
+  --ww-text-inverse: #F5F2E9;
+
+  /* Light Theme Action & Brand Tokens */
+  --ww-primary: #173F35;
+  --ww-primary-hover: #285B49;
+  --ww-secondary: #DDE8D9;
+  --ww-accent: #D88956;
+
+  /* Semantic Status Tokens */
+  --ww-success: #38835B;
+  --ww-success-bg: rgba(56, 131, 91, 0.12);
+  --ww-warning: #D59A42;
+  --ww-warning-bg: rgba(213, 154, 66, 0.14);
+  --ww-error: #C95B54;
+  --ww-error-bg: rgba(201, 91, 84, 0.12);
+  --ww-info: #527FA8;
+  --ww-info-bg: rgba(82, 127, 168, 0.12);
+
+  /* Elevation Shadows (subtle & soft) */
+  --ww-shadow-soft: 0 1px 2px rgba(23, 63, 53, 0.05);
+  --ww-shadow-card: 0 4px 16px rgba(23, 63, 53, 0.05), 0 1px 3px rgba(23, 63, 53, 0.04);
+  --ww-shadow-modal: 0 20px 44px rgba(23, 63, 53, 0.14), 0 4px 12px rgba(23, 63, 53, 0.06);
+
+  /* Spacing, Radii, Motion */
+  --ww-space-unit: 4px;
+  --ww-radius-control: 12px;
+  --ww-radius-card-sm: 14px;
+  --ww-radius-card-md: 18px;
+  --ww-radius-card-lg: 22px;
+  --ww-duration-fast: 150ms;
+  --ww-duration-normal: 220ms;
+  --ww-duration-slow: 320ms;
+
+  color-scheme: light;
+}
+
+[data-theme='dark'],
+.dark {
+  /* Dark Theme Surface & Ink Tokens */
+  --ww-bg: #111714;
+  --ww-sidebar: #161F1B;
+  --ww-card: #1C2721;
+  --ww-elevated: #24312A;
+  --ww-soft: #24312A;
+  --ww-border: #2D3932;
+
+  --ww-text-primary: #F0F3EF;
+  --ww-text-secondary: #A6B3AA;
+  --ww-text-inverse: #111714;
+
+  /* Dark Theme Action & Brand Tokens */
+  --ww-primary: #82B69A;
+  --ww-primary-hover: #97C7AD;
+  --ww-secondary: #426C56;
+  --ww-accent: #D99A70;
+
+  /* Semantic Backgrounds tuned for Dark Surfaces */
+  --ww-success-bg: rgba(56, 131, 91, 0.2);
+  --ww-warning-bg: rgba(213, 154, 66, 0.2);
+  --ww-error-bg: rgba(201, 91, 84, 0.2);
+  --ww-info-bg: rgba(82, 127, 168, 0.2);
+
+  --ww-shadow-soft: 0 1px 3px rgba(0, 0, 0, 0.24);
+  --ww-shadow-card: 0 6px 20px rgba(0, 0, 0, 0.22), 0 1px 4px rgba(0, 0, 0, 0.16);
+  --ww-shadow-modal: 0 24px 48px rgba(0, 0, 0, 0.45);
+
+  color-scheme: dark;
+}
